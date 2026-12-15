@@ -1,12 +1,13 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Leonardo%20Fragoso&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Pleno%20%7C%20Focon%20Engenharia%20%7C%20TI%20%7C%20IA%20Aplicada&descAlignY=58&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Leonardo%20Fragoso&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Focon%20Engenharia%20%7C%20Fundador%20da%20Codeiro%20%7C%20IA%20e%20Automa%C3%A7%C3%A3o&descAlignY=58&descSize=18)
 
 <div align="center">
 
-### Desenvolvedor Full Stack Pleno @ Focon Engenharia • Responsável por TI • Software Engineering • IA Aplicada
+### Engenheiro de Software @ Focon Engenharia (FóconTech) • Fundador da Codeiro Software House • IA Aplicada & Automação
 
 Atuo no desenvolvimento e evolução de **sistemas corporativos, APIs, aplicações Full Stack, integrações, automações e soluções com Inteligência Artificial**, conectando Engenharia de Software, infraestrutura e necessidades reais do negócio.
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-leonardo-fragoso-react.vercel.app/)
+[![Codeiro](https://img.shields.io/badge/Codeiro-codeiro.com.br-A3E635?style=for-the-badge&logo=googlechrome&logoColor=black)](https://codeiro.com.br)
+[![Instagram](https://img.shields.io/badge/Instagram-@codeiro.softwarehouse-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/codeiro.softwarehouse/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardorfragoso/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonardorfragoso@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LeonardoRFragoso)
@@ -21,7 +22,7 @@ Não comecei minha carreira como desenvolvedor.
 
 Antes de escrever código, trabalhei com **operações, suporte, infraestrutura e gestão de TI**. Essa experiência moldou a forma como enxergo tecnologia: software só gera valor quando resolve problemas reais, melhora processos e sustenta a operação do negócio.
 
-Atualmente atuo como **Desenvolvedor Full Stack Pleno na Focon Engenharia**, sendo também responsável pelo **setor de TI da empresa**.
+Atualmente atuo com **Desenvolvimento e TI na Focon Engenharia (FóconTech)**, sendo também responsável pelo **setor de TI da empresa**.
 
 Minha atuação envolve desenvolvimento, manutenção e evolução de sistemas corporativos, além da organização e amadurecimento do ambiente tecnológico da empresa, conectando **Engenharia de Software, infraestrutura, automação, segurança e necessidades do negócio**.
 
@@ -31,7 +32,7 @@ Trabalho no ciclo completo de desenvolvimento:
 
 Antes da Focon, na **iTracker (Grupo ICTSI)**, participei do desenvolvimento e evolução de sistemas utilizados em operação portuária privada de grande porte, atuando desde a análise de requisitos até implantação e sustentação em produção.
 
-Além da atuação corporativa, desenvolvo **produtos SaaS, automações e soluções com IA aplicada**. Paralelamente, estou estruturando a **Fundativa**, minha software house, com foco em desenvolvimento de sistemas, produtos digitais, automação, IA aplicada e evolução contínua de software para empresas.
+Além da atuação corporativa, desenvolvo **produtos SaaS, automações e soluções com IA aplicada**. Sou fundador da **Codeiro Software House**, minha software house de sistemas sob medida, IA e automação para empresas — [codeiro.com.br](https://codeiro.com.br) · [@codeiro.softwarehouse](https://www.instagram.com/codeiro.softwarehouse/).
 
 > **Tecnologia não é apenas código. É arquitetura, operação, segurança, usuários, processos e resultado para o negócio.**
 
@@ -41,7 +42,7 @@ Além da atuação corporativa, desenvolvo **produtos SaaS, automações e solu�
 
 ## 🏗️ Focon Engenharia
 
-### Desenvolvedor Full Stack Pleno | Responsável pelo Setor de TI
+### Desenvolvimento e TI | Responsável pelo Setor de TI
 
 Atuo no desenvolvimento, manutenção e evolução dos sistemas corporativos da Focon Engenharia e na estruturação tecnológica da área de TI.
 
@@ -63,6 +64,23 @@ Principais frentes de atuação:
 **Tecnologias e áreas**
 
 `Python` `FastAPI` `Django` `React` `Next.js` `Vue.js` `TypeScript` `PostgreSQL` `Supabase` `Redis` `Docker` `REST APIs` `Cloud` `DevOps` `IA Aplicada`
+
+---
+
+## 💻 Codeiro Software House
+
+### Fundador
+
+Software house de **sistemas sob medida, IA e automação** para empresas que precisam sair do processo manual e ganhar escala com tecnologia.
+
+Frentes atuais:
+
+- Sistemas sob medida e plataformas SaaS próprias
+- Automação de processos e integrações
+- IA aplicada e agentes
+- Plataforma de cursos white-label (produto próprio)
+
+🌐 [codeiro.com.br](https://codeiro.com.br) · 📸 [@codeiro.softwarehouse](https://www.instagram.com/codeiro.softwarehouse/)
 
 ---
 
@@ -181,38 +199,48 @@ Principais frentes de atuação:
 
 # 🚀 Projetos em destaque
 
-## 🏗️ FoconFlow
+## 🏗️ FóconPlan
 
-### Gestão de apontamentos e rentabilidade de projetos
+### SaaS de gestão para engenharia e construção — Focon Engenharia
 
-[![Repositório](https://img.shields.io/badge/Repositório-desafio--focon-181717?style=flat-square&logo=github)](https://github.com/LeonardoRFragoso/desafio-focon)
-[![Demo](https://img.shields.io/badge/Live-Demo-000000?style=flat-square&logo=vercel)](https://desafio-focon.vercel.app/)
+[![Produto](https://img.shields.io/badge/Live-foconplan.com.br-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://foconplan.com.br)
 
-Aplicação Full Stack desenvolvida inicialmente como desafio técnico e evoluída como produto para gestão de projetos, horas e indicadores financeiros.
+Plataforma SaaS de gestão para empresas de engenharia e construção, com módulos nativos de Qualidade e Inteligência, sincronização em tempo real com o ecossistema Fócon e evolução contínua em produção.
 
-**Destaques**
-
-- Autenticação por perfis
-- Row Level Security
-- Gestão de projetos e membros
-- Apontamentos e aprovação de horas
-- Dashboards financeiros
-- Receita, custos, resultado e margem
-- Migrações automatizadas
-- CI/CD
-- Testes de comportamento e E2E
-
-**Stack:** `React` `TypeScript` `Supabase` `PostgreSQL` `Vite` `Tailwind CSS`
+**Stack:** `React` `TypeScript` `Supabase` `PostgreSQL` `Cloud`
 
 ---
 
-## 🚚 LogiFlow
+## 🤖 AgentesIA — Agent Center
+
+### Plataforma multiagente com governança
+
+Sistema de agentes de IA especializados que operam com governança, auditoria, evidências e supervisão humana — uma "empresa virtual" de agentes com gerente, filas duráveis e trilhas de decisão verificáveis.
+
+**Stack:** `Python` `LLMs` `AI Agents` `Multi-Agent Systems` `Guardrails` `Human-in-the-loop`
+
+---
+
+## 🚀 ProFlow
+
+### SaaS de gestão para freelancers e operações
+
+[![Produto](https://img.shields.io/badge/Live-proflow.pro-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://www.proflow.pro/)
+[![Case Study](https://img.shields.io/badge/Case_Study-GitHub-181717?style=flat-square&logo=github)](https://github.com/LeonardoRFragoso/proflow-case-study)
+
+Produto SaaS que centraliza projetos, clientes, propostas, pagamentos, gestão financeira, automações e recursos assistidos por IA. É também o CRM de leads da Codeiro.
+
+**Arquitetura:** `Django REST Framework` · `Vue.js` · `PostgreSQL` · `Redis` · `Celery` · `WebSockets` · `OpenAI` · `OAuth`
+
+---
+
+## 🚚 LogiFlow CRM
 
 ### SaaS multi-tenant para logística
 
 [![Repositório](https://img.shields.io/badge/Repositório-LogiFlow-181717?style=flat-square&logo=github)](https://github.com/LeonardoRFragoso/LogiFlow)
 
-Plataforma logística que combina fluxos comerciais, operacionais e financeiros.
+Plataforma logística que combina CRM, fluxos operacionais e financeiros em arquitetura multi-tenant.
 
 **Destaques:** arquitetura multi-tenant, CRM, gestão operacional, workflows de transporte, fluxos fiscais, processamento assíncrono e cache.
 
@@ -232,75 +260,41 @@ SaaS financeiro que combina conversação via WhatsApp, Inteligência Artificial
 
 ---
 
-## ⚖️ Legal AI Copilot
+## 🎓 Plataforma de Cursos White-Label
 
-### Análise de contratos com Inteligência Artificial
+### Produto próprio da Codeiro
 
-[![Repositório](https://img.shields.io/badge/Repositório-Legal--AI--Copilot-181717?style=flat-square&logo=github)](https://github.com/LeonardoRFragoso/Legal-AI-Copilot)
-
-Plataforma com RBAC, revisão humana, agentes, RAG, guardrails e Structured Outputs.
-
-**Stack:** `FastAPI` `React` `TypeScript` `OpenAI` `RAG`
-
----
-
-## 🔮 Oráculo
-
-### Analytics e conhecimento empresarial com IA
-
-[![Repositório](https://img.shields.io/badge/Repositório-Oraculo-181717?style=flat-square&logo=github)](https://github.com/LeonardoRFragoso/Oraculo)
-
-Plataforma para interação com dados e conhecimento empresarial através de linguagem natural, combinando NL2SQL, RAG híbrido, Knowledge Graph e agentes.
-
-**Stack:** `FastAPI` `React` `PostgreSQL` `Redis` `FAISS` `DuckDB` `RAG`
-
----
-
-# 🏢 Produtos e sistemas em produção
-
-## 🚀 ProFlow
-
-### SaaS para freelancers
-
-[![Produto](https://img.shields.io/badge/Live-proflow.pro-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://www.proflow.pro/)
-[![Case Study](https://img.shields.io/badge/Case_Study-GitHub-181717?style=flat-square&logo=github)](https://github.com/LeonardoRFragoso/proflow-case-study)
-
-Produto SaaS que centraliza projetos, clientes, propostas, pagamentos, gestão financeira, automações e recursos assistidos por IA.
-
-**Arquitetura:** `Django REST Framework` · `Vue.js` · `PostgreSQL` · `Redis` · `Celery` · `Django Channels` · `WebSockets` · `OpenAI` · `Mercado Pago` · `OAuth`
-
----
-
-## 🎓 Plataforma de Cursos — WR Consultoria
-
-Plataforma Full Stack para gestão de treinamentos e alunos, incluindo cursos, turmas, aulas, matrículas, vídeos, controle de acesso, conclusão de treinamento, certificados e dashboard administrativo.
+Plataforma completa de cursos para escolas e empresas venderem com a própria marca: administração de cursos, turmas e alunos, área do aluno, certificados, apps mobile, API e pagamentos.
 
 **Stack:** `FastAPI` · `SQLAlchemy` · `Alembic` · `Vue.js` · `Pinia` · `Vite`
 
 ---
 
-## 🌐 WR Consultoria — Ecossistema Digital
+# 📦 Outros projetos
 
-Atuação na modernização e evolução do ambiente digital da empresa, envolvendo desenvolvimento web, SEO técnico, integrações de Analytics, automações, deploy, manutenção e evolução contínua.
+- **FoconFlow** — gestão de apontamentos e rentabilidade de projetos: [repositório](https://github.com/LeonardoRFragoso/desafio-focon) · [demo](https://desafio-focon.vercel.app/)
+- **Legal AI Copilot** — análise de contratos com IA, RBAC, RAG e revisão humana: [repositório](https://github.com/LeonardoRFragoso/Legal-AI-Copilot)
+- **Oráculo** — analytics e conhecimento empresarial com NL2SQL, RAG híbrido e Knowledge Graph: [repositório](https://github.com/LeonardoRFragoso/Oraculo)
+- **Syntax Lab** — plataforma interativa de aprendizado de sintaxe Python e JavaScript, em evolução como produto para novos programadores.
 
 ---
 
 # 🏢 Empreendedorismo & produtos próprios
 
-## Fundativa
+## Codeiro Software House
 
-Estou estruturando a **Fundativa** como software house voltada a empresas que precisam construir, modernizar ou evoluir seus sistemas.
+Fundei a **Codeiro** para ajudar empresas a construir, modernizar e evoluir seus sistemas — do problema ao produto, sem enrolação.
 
-Áreas de atuação planejadas:
+Áreas de atuação:
 
 - Desenvolvimento de sistemas sob medida
-- Plataformas SaaS
+- Plataformas SaaS próprias (ProFlow, LogiFlow CRM, PayFlow AI)
+- Plataforma de cursos white-label
 - Integrações e APIs
 - Automação de processos
-- IA aplicada ao negócio
-- Manutenção e evolução contínua de software
+- IA aplicada e agentes
 
-O objetivo é combinar **engenharia de software, produto, infraestrutura e visão de negócio** para construir soluções sustentáveis e evolutivas.
+🌐 [codeiro.com.br](https://codeiro.com.br) · 📸 [@codeiro.softwarehouse](https://www.instagram.com/codeiro.softwarehouse/) · 💼 [LinkedIn](https://www.linkedin.com/in/leonardorfragoso/)
 
 ---
 
@@ -308,7 +302,7 @@ O objetivo é combinar **engenharia de software, produto, infraestrutura e visã
 
 ## Focon Engenharia
 
-### Desenvolvedor Full Stack Pleno | Responsável pelo Setor de TI
+### Desenvolvimento e TI | Responsável pelo Setor de TI
 
 Atuação atual no desenvolvimento e evolução dos sistemas internos e na estruturação da área de TI, integrando desenvolvimento de software, infraestrutura, segurança, automação e necessidades de negócio.
 
@@ -381,13 +375,13 @@ Estudos e evolução contínua em:
 
 # 🤝 Contato
 
-Atualmente meu foco está em **Engenharia de Software Full Stack, arquitetura de sistemas, liderança técnica, DevOps, infraestrutura e IA aplicada**, contribuindo para a evolução tecnológica da Focon Engenharia e para a construção de produtos e negócios próprios.
+Atualmente meu foco está em **Engenharia de Software, arquitetura de sistemas, DevOps, infraestrutura e IA aplicada**, contribuindo para a evolução tecnológica da Focon Engenharia e para a **Codeiro**, minha software house de sistemas sob medida, IA e automação.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Leonardo_Fragoso-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardorfragoso/)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-Ver_Projetos-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolio-leonardo-fragoso-react.vercel.app/)
+[![Codeiro](https://img.shields.io/badge/Codeiro-codeiro.com.br-A3E635?style=for-the-badge&logo=googlechrome&logoColor=black)](https://codeiro.com.br)
 
 [![Email](https://img.shields.io/badge/Email-Entrar_em_Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leonardorfragoso@gmail.com)
 
@@ -397,7 +391,7 @@ Atualmente meu foco está em **Engenharia de Software Full Stack, arquitetura de
 
 <div align="center">
 
-### Full Stack. Visão de produto. Responsabilidade por TI. IA aplicada.
+### Engenharia de Software. Visão de produto. Responsabilidade por TI. IA aplicada e automação.
 
 **Construindo tecnologia para resolver problemas reais de negócio e operação.**
 
